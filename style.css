@@ -1,0 +1,59 @@
+/*importando fontes do google */
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single+Ink:wght@100..900&family=Kablammo&display=swap');
+@import url('https://fonts.cdnfonts.com/css/minecraft-4');
+@import url('https://fonts.cdnfonts.com/css/ninja-naruto');
+@import url('https://fonts.cdnfonts.com/css/batman-the-dark-knight');
+/* resete basico*/
+*{
+    box-sizing: border-box;
+   margin: 0%;
+   padding: 0%;
+   text-align: center;
+}
+h1{ 
+    font-family: "Bitcount Grid Single Ink", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings:
+      "slnt" 0,
+      "CRSV" 0.5,
+      "ELSH" 0,
+      "ELXP" 0,
+      "SZP1" 0,
+      "SZP2" 0,
+      "XPN1" 0,
+      "XPN2" 0,
+      "YPN1" 0,
+      "YPN2" 0;
+/*alterar o estilo da fonte*/
+ font-size: 120px;
+
+}nter
+p{
+font-family: "Kablammo", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "MORF" 0;
+    /* muda a fonte do texto*/
+    font-size: 20px;/*aumenta o tamanho da fonte*/
+    font-weight: 200;/*altera a largura de 100 até 900*/
+    font-weight:bolder;/*deixa em negrito*/
+   
+h2{
+    font-family: 'Minecraft', sans-serif;   
+    font-size: 80px;
+    
+}
+}
+h3{
+    font-family: 'Ninja Naruto', sans-serif;
+    font-size: 60px;                                
+}
+h4{
+    font-family: 'Batman The Dark Knight', sans-serif;
+ font-size: 30px;
+}
+
